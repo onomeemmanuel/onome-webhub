@@ -1,0 +1,155 @@
+/* Global dark theme with Matrix background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #f4f6f9;
+
+    /* Matrix-style background image */
+    background:url(coding-image/) center center fixed;
+    background-size: cover;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Light overlay for readability */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(14, 13, 13);
+    background-size: cover;
+    z-index: -1;
+}
+
+/* Neon headings */
+h1,
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: #df167a;
+    text-shadow:
+        0 0 10px #df167a,
+        0 0 20px #df167a,
+        0 0 40px #df167a;
+}
+
+/* Glassmorphism + neon panels */
+form,
+.success {
+    max-width: 400px;
+    margin: 40px auto;
+    background: rgba(228, 234, 226, 0.874);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #00ff99;
+    box-shadow:
+        0 0 10px #00ff99,
+        0 0 20px #00ff99,
+        0 0 40px #00ff99;
+    color: #fff;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Neon buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #000;
+    color: #ed791a;
+    border: 2px solid #00ff99;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+    box-shadow:
+        0 0 5px #55cd06,
+        0 0 10px #00ff99,
+        0 0 20px #00ff99;
+}
+
+button:hover {
+    background: #0233a3;
+    color: #000;
+    box-shadow:
+        0 0 10px #00ff99,
+        0 0 20px #00ff99,
+        0 0 40px #00ff99;
+    transform: scale(1.05);
+}
+
+/* Navigation links */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #f4f6f9;
+    font-weight: bold;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #00ff99;
+    text-shadow:
+        0 0 5px #00ff99,
+        0 0 10px #00ff99;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    form {
+        width: 90%;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+}
